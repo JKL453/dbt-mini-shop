@@ -1,0 +1,12 @@
+name: "dbt_mini_shop"
+version: "1.0.0"
+config-version: 2
+
+# name for database connection
+profile: "dbt_mini_shop"
+
+# paths to model files
+model-paths: ["models"]
+
+# paths to raw data files
+seed-paths: ["seeds"]
